@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#e6e4de" />
+  <title>HangFlash</title>
+  <link rel="manifest" href="./manifest.json?v=5" />
+  <link rel="stylesheet" href="./style.css?v=5" />
+</head>
+<body>
+  <div id="app" class="app" data-radius="round" data-density="normal">
+    <header class="topbar">
+      <div class="brand">
+        <button type="button" id="brandIconBtn" class="brand-icon" aria-label="Đổi icon">🐾</button>
+        <button type="button" id="brandTitleBtn" class="brand-title-btn" aria-label="Tuỳ chỉnh hồ sơ">
+          <span id="brandTitle" class="brand-title">HangFlash</span>
+          <span class="brand-edit">✏️</span>
+        </button>
+      </div>
+      <div class="stats-pills">
+        <span class="pill" id="streakPill">🍓 1</span>
+        <span class="pill" id="xpPill">✨ 55 XP</span>
+      </div>
+    </header>
+
+    <main id="viewRoot" class="view-root" aria-live="polite"></main>
+
+    <div id="modalRoot" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+    <nav class="bottom-nav" aria-label="Điều hướng chính">
+      <button type="button" class="nav-btn is-active" data-tab="home" aria-label="Trang chủ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5Z" />
+        </svg>
+        <span class="nav-label">Trang chủ</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="roadmap" aria-label="Lộ trình">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <rect x="4" y="4" width="16" height="16" rx="3" />
+          <path d="M8 9h8M8 13h8M8 17h5" />
+        </svg>
+        <span class="nav-label">Lộ trình</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="decks" aria-label="Bộ thẻ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <rect x="4" y="6" width="13" height="14" rx="2.5" />
+          <path d="M8 3.5h10.5A2.5 2.5 0 0 1 21 6v11.5" />
+        </svg>
+        <span class="nav-label">Bộ thẻ</span>
+      </button>
+      <button type="button" class="nav-btn" data-tab="settings" aria-label="Cài đặt">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+        </svg>
+        <span class="nav-label">Cài đặt</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="./script.js?v=5"></script>
+</body>
+</html>
